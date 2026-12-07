@@ -1,4 +1,6 @@
 # 🔍 DOCUCENTER_TEST
+> **Canonical remote**: `http://100.109.222.14:3005/jordan/docucenter-test.git` — self-hosted Gitea on the `homelab-dell` node (tailnet only).
+
 This service has signup and login with JWT, also you can get the comsuption by periods
 
 # POSTMAN
